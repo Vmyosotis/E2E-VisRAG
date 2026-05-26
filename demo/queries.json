@@ -1,0 +1,9 @@
+[
+  {
+    "question_id": "demo-001",
+    "doc_id": "demo-doc-001",
+    "question": "What information is shown in the document image?",
+    "answers": ["RITZBO"],
+    "vision_feats_path": "vision_feats/demo-doc-001.pt"
+  }
+]

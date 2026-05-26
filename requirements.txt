@@ -1,0 +1,13 @@
+transformers==4.46.3
+tokenizers==0.20.3
+peft==0.12.0
+PyMuPDF
+img2pdf
+einops
+easydict
+addict 
+Pillow
+numpy
+datasets
+tensorboard
+accelerate
